@@ -16,7 +16,7 @@ Subway Station
 
 ![2025-05-01-164317](https://github.com/user-attachments/assets/9730e64e-0df3-4f26-b9e0-093d30a48f09)
 
-Russian Consolate
+Russian Consulate
 
 ***
 
